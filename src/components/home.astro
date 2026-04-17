@@ -41,12 +41,12 @@ const { name, photoUrl, intro, introHtml, resumeUrl, socials } = data;
 
 <section id="home" class="flex flex-col items-center justify-center pt-10 pb-10 md:pt-30 md:pb-25 gap-1 min-h-[80vh] text-center" >
   <div class="relative group mb-2 reveal-content" style="animation-delay: 100ms;">
-    <div class="balloon-float w-20 h-20 md:w-24 md:h-24 rounded-full border-2 border-accent overflow-hidden shadow-[0_0_50px_rgba(164,118,255,0.2)]">
+    <div class="balloon-float w-36 h-36 md:w-42 md:h-42 rounded-full border-2 border-accent overflow-hidden shadow-[0_0_50px_rgba(164,118,255,0.2)]">
       <img 
         src={photoUrl}
         alt={name}
         onerror="this.onerror=null;this.src='/placeholder.jpeg';"
-        class="w-full h-full object-cover scale-110" 
+        class="w-full h-full object-cover object-[center_25%] scale-100" 
       />
     </div>
     <div class="balloon-float absolute -z-10 top-0 left-0 w-full h-full bg-accent rounded-full blur-[80px] opacity-20"></div>
@@ -68,18 +68,14 @@ const { name, photoUrl, intro, introHtml, resumeUrl, socials } = data;
       set:html={introHtml} 
     />
   </div>
-
+<!-- 
   <div class="mt-8 mb-4 reveal-content" style="animation-delay: 400ms;">
     <a 
       href={resumeUrl} 
       target="_blank" 
       rel="noopener noreferrer"
       class="group relative inline-flex items-center justify-center px-10 py-2 bg-white/5 border border-white/10 rounded-full text-white font-body transition-all duration-300
-
-             <!-- /* Mobile: Always active */ -->
              border-accent/50 bg-accent/10 shadow-[0_0_20px_rgba(var(--accent-rgb),0.3)]
-             
-             <!-- /* Desktop: Reset and hover */ -->
              md:border-white/10 md:bg-white/5 md:shadow-none md:hover:border-accent/50 md:hover:bg-accent/10 md:hover:shadow-[0_0_20px_rgba(var(--accent-rgb),0.3)] 
              hover:scale-105"
     >
@@ -89,9 +85,7 @@ const { name, photoUrl, intro, introHtml, resumeUrl, socials } = data;
         </span>
         
         <span class="text-[10px] text-gray-400 font-light whitespace-nowrap transition-all duration-300 
-                     /* Mobile: Always visible */
                      opacity-100 translate-y-0 
-                     /* Desktop: Hidden until hover */
                      md:opacity-0 md:translate-y-1 md:group-hover:opacity-100 md:group-hover:translate-y-0">
           Downloads PDF file
         </span>
@@ -99,7 +93,7 @@ const { name, photoUrl, intro, introHtml, resumeUrl, socials } = data;
       
       <div class="absolute inset-0 rounded-full blur-md bg-accent/20 -z-10 opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-500"></div>
     </a>
-</div>
+</div> -->
 
   <div class="flex gap-6 mt-4 reveal-content" style="animation-delay: 500ms;">
     {socials.map((social) => (
